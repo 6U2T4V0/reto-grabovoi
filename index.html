@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reto Grabovoi 21 días</title>
+<style>
+body{margin:0;font-family:Georgia,serif;background:#070a22;color:#fff8e6;text-align:center}
+.banner{padding:48px 20px;background:radial-gradient(circle at 20% 20%,#4b1d8f,transparent 45%),radial-gradient(circle at 85% 10%,#0b5f7a,transparent 45%),#0a0c2c}
+.formula{color:#ffe296;font-size:28px;letter-spacing:1px}
+h1{font-size:52px;margin:18px 0 8px}
+.sub{font-size:24px;color:#cfe6ff}
+.card{max-width:680px;margin:28px auto;background:#fff;color:#182048;border-radius:18px;padding:28px;text-align:left;font-family:Arial,sans-serif}
+.card h2{color:#5c3096;margin-top:0}
+input{width:100%;box-sizing:border-box;padding:14px;margin:8px 0 16px;border:1px solid #c9cede;border-radius:10px;font-size:17px}
+button{width:100%;padding:16px;border:0;border-radius:12px;background:#b3401e;color:white;font-size:19px;font-weight:bold}
+.note{color:#666;font-size:14px;line-height:1.45}
+.footer{padding:10px 20px 42px;color:#cfe6ff}
+</style>
+</head>
+<body>
+<section class="banner">
+<div class="formula">G1(G1)=K1i(G1(π))</div>
+<h1>Códigos Grabovoi</h1>
+<div class="sub">Reto práctico de 21 días<br>Dinero · Amor · Paz interior</div>
+</section>
+<main class="card" id="agenda">
+<h2>Tu agenda de ventas de regalo</h2>
+<p>Déjanos tu nombre, tu correo y la palabra clave que viene en tu ebook. Te mandamos la agenda en PDF para imprimir y llenar a mano.</p>
+<label>Nombre<input id="nombre" autocomplete="name"></label>
+<label>Correo<input id="correo" type="email" autocomplete="email"></label>
+<label>Palabra clave<input id="clave" autocomplete="off"></label>
+<button id="enviar">Quiero mi agenda gratis</button>
+<p class="note" id="mensaje">Al enviar aceptas recibir la agenda y novedades del reto. Puedes darte de baja cuando quieras.</p>
+</main>
+<div class="footer">El código enfoca. La acción mueve.</div>
+<script>
+document.getElementById('enviar').addEventListener('click',function(){
+  var clave=document.getElementById('clave').value.trim().toUpperCase();
+  var correo=document.getElementById('correo').value.trim();
+  var mensaje=document.getElementById('mensaje');
+  if(!correo || clave!=='AGENDA21'){mensaje.textContent='Revisa tu correo y la palabra clave de tu ebook.';return;}
+  mensaje.innerHTML='Listo. <a href="agenda-ventas-21-dias.pdf" download>Descarga tu agenda en PDF</a>.';
+});
+</script>
+</body>
+</html>
